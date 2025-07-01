@@ -1,0 +1,11 @@
+com\example\demo\DemoApplication.class
+com\example\demo\dto\PostDTO.class
+com\example\demo\DataLoader.class
+com\example\demo\model\User.class
+com\example\demo\repository\UserRepository.class
+com\example\demo\controller\UserGraphQLController.class
+com\example\demo\dto\UserWithPostsDTO.class
+com\example\demo\model\Post.class
+com\example\demo\dto\UserDTO.class
+com\example\demo\controller\UserRestController.class
+com\example\demo\repository\PostRepository.class
